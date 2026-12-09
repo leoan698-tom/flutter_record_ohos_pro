@@ -7,6 +7,6 @@
   "license": "MIT",
   "dependencies": {
     "@ohos/flutter_ohos": "file:./har/flutter.har",
-    "@leoan/ohos-audio-recorder-core": "file:../packages/ohos_audio_recorder_core"
+    "ohos_audio_recorder_core": "file:../packages/ohos_audio_recorder_core"
   }
 }

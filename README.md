@@ -34,7 +34,7 @@ dependencies:
 ### 2. 纯 ArkTS 项目直接引用核心 HAR
 
 ```bash
-ohpm install @leoan/ohos-audio-recorder-core
+ohpm install ohos_audio_recorder_core
 ```
 
 ### 3. 必需权限（`ohos/entry/src/main/module.json5`）

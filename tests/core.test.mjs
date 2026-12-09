@@ -9,7 +9,7 @@ const repoRoot = path.resolve(__dirname, '..');
 
 test('OHPM HAR audit gate passes with zero @ohos/flutter_ohos dependency', () => {
   const pkg = auditOhpmHarPackage(repoRoot, 'ohos_audio_recorder_core', 'RecordOhosPlugin');
-  assert.equal(pkg.name, '@leoan/ohos-audio-recorder-core');
+  assert.equal(pkg.name, 'ohos_audio_recorder_core');
 });
 
 test('WavHeaderCodec generates valid 44-byte RIFF/WAVE header and patches stop-time length', () => {

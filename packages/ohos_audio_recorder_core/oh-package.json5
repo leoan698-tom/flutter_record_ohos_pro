@@ -1,9 +1,12 @@
 {
-  "name": "@leoan/ohos-audio-recorder-core",
+  "name": "ohos_audio_recorder_core",
   "version": "1.0.0",
   "description": "Pure ArkTS HarmonyOS NEXT dual-engine audio recorder core (AudioCapturer + AVRecorder) supporting PCM16 stream, WAV, lossless FLAC, hardware 3A AEC/ANS/AGC, and audio interruption recovery without Flutter engine dependency.",
   "main": "Index.ets",
-  "author": "leoan698-tom",
+  "author": {
+    "name": "leoan698-tom",
+    "url": "https://github.com/leoan698-tom"
+  },
   "license": "MIT",
   "keywords": [
     "openharmony",

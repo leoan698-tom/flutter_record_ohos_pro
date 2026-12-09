@@ -1,11 +1,11 @@
-# @leoan/ohos-audio-recorder-core
+# ohos_audio_recorder_core
 
 Pure ArkTS HarmonyOS NEXT dual-engine audio recorder core (`AudioCapturer` + `AVRecorder`) supporting real-time PCM16 streaming, stop-time RIFF WAV header patching, lossless FLAC framing, hardware 3A (`AEC`/`ANS`/`AGC`) via `SOURCE_TYPE_VOICE_COMMUNICATION`, and `audioInterrupt` pause/resume recovery. Zero Flutter engine dependency.
 
 ## Installation
 
 ```bash
-ohpm install @leoan/ohos-audio-recorder-core
+ohpm install ohos_audio_recorder_core
 ```
 
 ## Required Permission (`module.json5`)

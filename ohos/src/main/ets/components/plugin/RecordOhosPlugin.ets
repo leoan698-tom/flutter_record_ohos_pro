@@ -18,7 +18,7 @@ import {
   RecorderCoreSession,
   RecorderStartConfig,
   RecorderStateCode
-} from '@leoan/ohos-audio-recorder-core';
+} from 'ohos_audio_recorder_core';
 
 const MESSAGES_CHANNEL = 'com.llfbandit.record/messages';
 const EVENTS_CHANNEL_PREFIX = 'com.llfbandit.record/events/';
