@@ -1,0 +1,12 @@
+{
+  "name": "record_ohos",
+  "version": "1.2.0",
+  "description": "OpenHarmony federated plugin bridge for Flutter record delegating to @leoan/ohos-audio-recorder-core.",
+  "main": "Index.ets",
+  "author": "leoan698-tom",
+  "license": "MIT",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "@leoan/ohos-audio-recorder-core": "file:../packages/ohos_audio_recorder_core"
+  }
+}

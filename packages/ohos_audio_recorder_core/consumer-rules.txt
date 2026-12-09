@@ -1,0 +1,6 @@
+# Consumer ProGuard / ArkGuard rules for @leoan/ohos-audio-recorder-core
+-keep
+./src/main/ets/RecorderCoreSession.ets
+./src/main/ets/codec/WavHeaderCodec.ets
+./src/main/ets/codec/FlacVerbatimEncoder.ets
+./src/main/ets/dsp/AmplitudeMeter.ets

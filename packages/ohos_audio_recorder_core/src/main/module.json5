@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "ohos_audio_recorder_core",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet",
+      "2in1",
+      "wearable"
+    ]
+  }
+}

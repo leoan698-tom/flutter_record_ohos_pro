@@ -1,0 +1,26 @@
+name: record_ohos
+description: Pro OpenHarmony implementation of the record plugin supporting PCM16 streaming, WAV, lossless FLAC, hardware 3A AEC/ANS/AGC, and audio interruption recovery.
+version: 1.2.0
+repository: https://github.com/leoan698-tom/flutter_record_ohos_pro
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  record_platform_interface: ">=2.1.0 <3.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    implements: record
+    platforms:
+      ohos:
+        package: com.leoan.record_ohos
+        pluginClass: RecordOhosPlugin

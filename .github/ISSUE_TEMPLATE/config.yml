@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 企业级鸿蒙 NEXT 语音采集 / 流式 ASR / 3A 回声消除定制需求登记
+    url: https://github.com/leoan698-tom/flutter_record_ohos_pro/issues/new?template=enterprise_customization.yml
+    about: 针对 AI 语音助手、实时流式 ASR、低延迟通话降噪、自定义编码格式或纯 ArkTS HAR 封装，请提交此表单。

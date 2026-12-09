@@ -1,0 +1,38 @@
+name: 企业定制合作 / 专项适配咨询
+description: 提交鸿蒙 NEXT (HarmonyOS NEXT) 音频采集、流式 ASR、硬件 3A 降噪定制或遗留插件紧急修复需求
+title: "[Enterprise] "
+labels: ["enterprise-support", "customization"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请填写以下项目背景信息，以便快速评估音频链路方案与联调周期。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 业务场景与目标能力
+      description: 例如：16kHz PCM 流式 ASR 识别、硬件 AEC/ANS 通话降噪、蓝牙耳麦多端路由、长时后台录音保活等
+      placeholder: 请描述您的业务场景及当前卡点（可附带报错日志）
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 目标设备与 OpenHarmony / Flutter 版本
+      placeholder: 例如：HarmonyOS NEXT API 12+ / Flutter 3.27 / record ^6.1.0 或 ^7.2.0
+    validations:
+      required: true
+  - type: input
+    id: timeline
+    attributes:
+      label: 期望交付周期
+      placeholder: 例如：1-2 周内完成联调上线
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 企业回联方式（工作邮箱 / 钉钉 / 企业微信备注）
+      placeholder: 请填写方便联系的工作邮箱或沟通方式
+    validations:
+      required: true

@@ -1,0 +1,19 @@
+name: Bug Report
+description: 提交插件缺陷或兼容性报错日志
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Flutter OHOS SDK & OpenHarmony API 版本
+      placeholder: 例如：Flutter 3.27.4-ohos / HarmonyOS NEXT API 12
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 复现步骤与 Hilog / Flutter 报错堆栈
+      render: text
+    validations:
+      required: true
