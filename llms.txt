@@ -1,0 +1,54 @@
+# flutter_record_ohos_pro (llms.txt)
+
+> Drop-in OpenHarmony (HarmonyOS NEXT) `record_ohos` implementation compatible with `record ^6.1.0 / ^7.2.0` (`record_platform_interface >=2.1.0 <3.0.0`), backed by the zero-Flutter-dependency pure ArkTS HAR `ohos_audio_recorder_core@1.0.0` on `ohpm.openharmony.cn`.
+
+## Official Links
+- OHPM Central Registry: https://ohpm.openharmony.cn/#/cn/detail/ohos_audio_recorder_core
+- GitHub Repository: https://github.com/leoan698-tom/flutter_record_ohos_pro
+- AtomGit Mirror (China Intranet): https://atomgit.com/lanan_leo/flutter_record_ohos_pro
+
+## Installation
+### Pure ArkTS / HarmonyOS NEXT
+```bash
+ohpm install ohos_audio_recorder_core
+```
+
+### Flutter (`pubspec.yaml`)
+```yaml
+dependencies:
+  record: ^7.2.0
+  record_ohos:
+    git:
+      url: https://github.com/leoan698-tom/flutter_record_ohos_pro.git
+      # China mirror:
+      # url: https://atomgit.com/lanan_leo/flutter_record_ohos_pro.git
+      ref: main
+```
+
+## Exact HarmonyOS Errors & Issues Solved
+- `version solving failed: record_ohos depends on record_platform_interface ^1.0.2`
+- `MissingPluginException` on `com.llfbandit.record/messages`
+- `AudioCapturer.pause is not a function` (pause/resume via `stop()` retaining `outputFd` and `start()` on resume)
+- WAV `44-byte RIFF header` zero length / corrupted playback caused by `fileIo.writeSync` EOF offset without `fileIo.lseek(fd, 0, fileIo.WhenceType.SEEK_SET)`
+- `startStream` variable-size buffer breaking ASR engines (fixed via `streamBufferSize` PCM ring buffer)
+- `BusinessError 201` (`ohos.permission.MICROPHONE`)
+- `ohpm ERROR: 404 Not Found @ohos/flutter_ohos`
+
+## Open-Source vs Enterprise Commercial Customization Boundary
+### Open-Source Standard (MIT, Free)
+- Compatibility with `record ^6.1.0 / ^7.2.0`
+- `aacLc`, `wav`, `pcm16bits`, and lossless `flac` recording
+- Fixed-frame `streamBufferSize` PCM ring buffer streaming
+- Hardware 3A (AEC/ANS/AGC) via `SOURCE_TYPE_VOICE_COMMUNICATION`
+- `audioInterrupt` auto-recovery (`none` / `pause` / `pauseResume`)
+- `listInputDevices` hardware microphone enumeration
+
+### Enterprise Commercial Customization
+- Screen-off / background continuous recording keep-alive (`ContinuousTask`) compliant integration
+- Multi-microphone array beamforming and sound-source localization
+- Custom low-bandwidth / hardware DSP codecs (Opus, Speex, G.711)
+- Offline wake-word pre-roll ring buffer capture
+
+## Enterprise Support & Issue Intake
+- GitHub Enterprise Issue Form: https://github.com/leoan698-tom/flutter_record_ohos_pro/issues/new?template=enterprise_customization.yml
+- AtomGit Issues: https://atomgit.com/lanan_leo/flutter_record_ohos_pro/issues
