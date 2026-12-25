@@ -2,7 +2,13 @@
 
 > **企业级鸿蒙 NEXT 迁移与音频硬件定制支持**
 >
-> 遇到流式 ASR 语音识别断帧、硬件回声消除（AEC/ANS）失效、蓝牙麦克风路由切换或 `record` 高版本依赖冲突？欢迎通过 **[Enterprise Customization Issue 表单](https://github.com/leoan698-tom/flutter_record_ohos_pro/issues/new?template=enterprise_customization.yml)** 提交您的业务场景与联调需求。
+> 遇到流式 ASR 语音识别断帧、硬件回声消除（AEC/ANS）失效、蓝牙麦克风路由切换或 `record` 高版本依赖冲突？欢迎通过 **[GitHub Enterprise Customization Issue 表单](https://github.com/leoan698-tom/flutter_record_ohos_pro/issues/new?template=enterprise_customization.yml)** 或 **[AtomGit 国内镜像 Issues](https://atomgit.com/lanan_leo/flutter_record_ohos_pro/issues)** 提交您的业务场景与联调需求。
+
+## 官方已上架地址与双仓镜像
+
+- **OpenHarmony 三方库中心仓（已过审上线）**：[`ohos_audio_recorder_core`](https://ohpm.openharmony.cn/#/cn/detail/ohos_audio_recorder_core)（支持直接 `ohpm install ohos_audio_recorder_core`）
+- **AtomGit 国内镜像仓（企业内网直连）**：https://atomgit.com/lanan_leo/flutter_record_ohos_pro
+- **GitHub 主仓**：https://github.com/leoan698-tom/flutter_record_ohos_pro
 
 补齐社区版 `record_ohos` 长期缺失的核心生产能力：兼容 **`record ^6.1.0 / ^7.2.0`**（`record_platform_interface >=2.1.0 <3.0.0`），基于 OpenHarmony `@kit.AudioKit` (`AudioCapturer`) 与 `@kit.MediaKit` (`AVRecorder`) 双引擎架构，采用 **“纯原生 ArkTS 核心 HAR（零 Flutter 引擎依赖，可过审 ohpm 中心仓）+ Flutter 联邦插件桥接层”**。
 
@@ -28,6 +34,8 @@ dependencies:
   record_ohos:
     git:
       url: https://github.com/leoan698-tom/flutter_record_ohos_pro.git
+      # 国内网络 / 企业内网推荐使用 AtomGit 镜像：
+      # url: https://atomgit.com/lanan_leo/flutter_record_ohos_pro.git
       ref: main
 ```
 
